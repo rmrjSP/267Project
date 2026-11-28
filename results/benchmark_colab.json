@@ -1,0 +1,38 @@
+{
+  "source": "Google Colab T4 run",
+  "training_steps": 20000,
+  "sampling_steps": 100,
+  "batch_size": 32,
+  "intervals": [
+    {
+      "reuse_interval": 1,
+      "times_seconds": [1.36565324600042, 1.3752043800000138, 1.376559475999784],
+      "mean_seconds": 1.3724723673334058,
+      "std_seconds": 0.005944273135349302,
+      "encoder_calls_per_sample": 100,
+      "speedup_percent_vs_interval_1": 0.0
+    },
+    {
+      "reuse_interval": 2,
+      "times_seconds": [1.073341941000308, 1.0734677119999105, 1.0738234320001538],
+      "mean_seconds": 1.0735443616667908,
+      "std_seconds": 0.00024972940216918583,
+      "encoder_calls_per_sample": 50,
+      "speedup_percent_vs_interval_1": 21.78
+    },
+    {
+      "reuse_interval": 4,
+      "times_seconds": [0.9293553570000768, 0.9267704859998958, 0.9235448549998182],
+      "mean_seconds": 0.9265568993332636,
+      "std_seconds": 0.0029111334256393135,
+      "encoder_calls_per_sample": 25,
+      "speedup_percent_vs_interval_1": 32.45
+    }
+  ],
+  "quality_metric": {
+    "status": "pending",
+    "metric": "FID/KID",
+    "sample_count_per_condition": 1000,
+    "reference": "CIFAR-10 test split"
+  }
+}
