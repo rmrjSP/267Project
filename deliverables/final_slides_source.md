@@ -38,15 +38,15 @@ CIFAR-10, 32 by 32 images, compact UNet, 20,000 training steps, 100 sampling ste
 
 ## Slide 8 — Runtime results
 
-Interval 1: 1.372 s per batch.
+Interval 1: 1.322 s per batch.
 
-Interval 2: 1.074 s, 21.8% faster.
+Interval 2: 1.031 s, 22.0% faster.
 
-Interval 4: 0.927 s, 32.5% faster.
+Interval 4: 0.906 s, 31.5% faster.
 
 ## Slide 9 — Quality results
 
-Insert FID/KID results for 1,000 images per condition. If unavailable, label the result as pending and state that visual grids provide qualitative evidence only.
+Repeated-seed official metrics, 1,000 images per seed/condition (lower is better): FID interval 1 = 104.846 +/- 0.979, interval 2 = 105.615 +/- 1.847, interval 4 = 114.222 +/- 2.933. KID interval 1 = 0.046859 +/- 0.001880, interval 2 = 0.048055 +/- 0.003066, interval 4 = 0.048337 +/- 0.003322. Interval 4 was fastest but had worse quality; interval 2 stayed close to baseline.
 
 ## Slide 10 — Matched sample grids
 
@@ -58,6 +58,6 @@ Small model, low resolution, limited compute, single completed training run, and
 
 ## Slide 12 — Conclusion
 
-Feature reuse improved sampling efficiency in the compact experiment. Interval 2 is the conservative tradeoff; interval 4 is the more aggressive option. The next step is quantitative quality validation and multi-seed analysis.
+Feature reuse improved sampling efficiency in the compact experiment. Interval 2 is the practical compromise; interval 4 is faster but had worse FID and KID. A larger-model, more-seed study is the next step.
 
 References: Ho et al., DDPM, NeurIPS 2020; Li et al., Faster Diffusion, NeurIPS 2024.

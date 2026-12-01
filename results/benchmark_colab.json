@@ -6,33 +6,49 @@
   "intervals": [
     {
       "reuse_interval": 1,
-      "times_seconds": [1.36565324600042, 1.3752043800000138, 1.376559475999784],
-      "mean_seconds": 1.3724723673334058,
-      "std_seconds": 0.005944273135349302,
+      "times_seconds": [1.3223701689998961, 1.320186349999858, 1.3230027390000032],
+      "mean_seconds": 1.3218530859999191,
+      "std_seconds": 0.0012065219632435304,
       "encoder_calls_per_sample": 100,
       "speedup_percent_vs_interval_1": 0.0
     },
     {
       "reuse_interval": 2,
-      "times_seconds": [1.073341941000308, 1.0734677119999105, 1.0738234320001538],
-      "mean_seconds": 1.0735443616667908,
-      "std_seconds": 0.00024972940216918583,
+      "times_seconds": [1.0328827069997715, 1.032133762000285, 1.0268726730000708],
+      "mean_seconds": 1.0306297140000424,
+      "std_seconds": 0.002674166220172175,
       "encoder_calls_per_sample": 50,
-      "speedup_percent_vs_interval_1": 21.78
+      "speedup_percent_vs_interval_1": 22.03
     },
     {
       "reuse_interval": 4,
-      "times_seconds": [0.9293553570000768, 0.9267704859998958, 0.9235448549998182],
-      "mean_seconds": 0.9265568993332636,
-      "std_seconds": 0.0029111334256393135,
+      "times_seconds": [0.9044076979998863, 0.9049525260002156, 0.9077798620000976],
+      "mean_seconds": 0.9057133620000665,
+      "std_seconds": 0.0014780676743826047,
       "encoder_calls_per_sample": 25,
-      "speedup_percent_vs_interval_1": 32.45
+      "speedup_percent_vs_interval_1": 31.48
     }
   ],
   "quality_metric": {
-    "status": "pending",
-    "metric": "FID/KID",
+    "status": "completed",
+    "metric": "FID",
     "sample_count_per_condition": 1000,
-    "reference": "CIFAR-10 test split"
+    "reference": "CIFAR-10 test split",
+    "values": [
+      {"reuse_interval": 1, "mean": 105.59201049804688},
+      {"reuse_interval": 2, "mean": 103.49313354492188},
+      {"reuse_interval": 4, "mean": 113.41902160644531}
+    ],
+    "interpretation": "Lower is better. Official torchmetrics FID computed with 1,000 generated images per condition against the CIFAR-10 test reference set.",
+    "repeated_seed_analysis": {
+      "status": "completed",
+      "seeds": [7001, 7002, 7003],
+      "sample_count_per_seed_condition": 1000,
+      "results": [
+        {"reuse_interval": 1, "fid_mean": 104.84609731038411, "fid_std": 0.9785955759614327, "kid_mean": 0.04685850813984871, "kid_std_across_seeds": 0.0018800963522530908},
+        {"reuse_interval": 2, "fid_mean": 105.61490885416667, "fid_std": 1.8471741394879286, "kid_mean": 0.04805540293455124, "kid_std_across_seeds": 0.0030656875885143194},
+        {"reuse_interval": 4, "fid_mean": 114.22246551513672, "fid_std": 2.932637247490704, "kid_mean": 0.04833729937672615, "kid_std_across_seeds": 0.0033221902802853067}
+      ]
+    }
   }
 }

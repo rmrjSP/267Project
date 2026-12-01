@@ -59,9 +59,9 @@ The notebook runs the compact training workflow, displays matched sample grids, 
 
 ## Reproducibility and limitations
 
-This is a small-scale adaptation intended to test the speed-quality tradeoff. It does not reproduce the original Faster Diffusion text-to-image scale. The final report must record whether FID/KID completed; if it is unavailable, the report must identify the fallback proxy and treat the visual grids as qualitative evidence only.
+This is a small-scale adaptation intended to test the speed-quality tradeoff. It does not reproduce the original Faster Diffusion text-to-image scale. In the verified Colab run, official FID and KID were computed with `torchmetrics` across seeds 7001, 7002, and 7003, using 1,000 generated images per seed and condition. If `torchmetrics` is unavailable in another runtime, the evaluation script falls back to a clearly labeled pixel-summary proxy that must not be called FID/KID.
 
 ## Submission links
 
 - Colab: https://colab.research.google.com/drive/1PP28NG3CYm-XnY-b9_JJhOB7WJ4qyJum
-- GitHub: pending public repository URL
+- GitHub: https://github.com/rmrjSP/267Project
